@@ -30,7 +30,7 @@ def make_trajectory(duration=600.0, dt=0.1):
             pitch = np.radians(90.0 - 80.0 * frac)  # from 90 deg down to 10 deg
 
         # Engine pushes along the pitch direction, gravity pulls down
-        thrust = 15.0  # thrust acceleration [m/s^2]
+        thrust = 20.0  # thrust acceleration [m/s^2]
         acc[k] = [thrust * np.cos(pitch), thrust * np.sin(pitch) - G]
 
         # Step forward in time (simple Euler integration)
